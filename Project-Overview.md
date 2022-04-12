@@ -1,7 +1,7 @@
 Osun Smart Water Bottle aims to provide Water Quality Monitoring Features in Real Time..
 
-# Motivation
+## Motivation
 To reduce illnesses caused by water posioning
 
-# Goals
+## Goals
 Monitor water using Turbidity Values
