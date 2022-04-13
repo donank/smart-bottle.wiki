@@ -1,3 +1,3 @@
 Welcome to the smart-bottle wiki!
 
-![image](https://user-images.githubusercontent.com/72262907/163080622-c21391cb-4fa5-4c4b-9f91-52bbf31b3b64.png)
+![image](https://user-images.githubusercontent.com/72262907/163080654-e464f78e-52d6-48b8-9436-f17266477db5.png)
